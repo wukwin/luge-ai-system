@@ -29,11 +29,11 @@ export default function Contact() {
       setSuccess(true)
       setForm({ name: '', wechat: '', business: '' })
     } else {
-      alert('提交失败：' + JSON.stringify(data))  // 加这行
+       console.log('提交失败：' + JSON.stringify(data))  // 加这行
     }
   } catch (err) {
     console.error('fetch error:', err)  // 改这行
-    alert('网络错误：' + err)           // 加这行
+     console.log('网络错误：' + err)           // 加这行
   } finally {
     setSubmitting(false)
   }
