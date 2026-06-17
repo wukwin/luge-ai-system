@@ -11,26 +11,33 @@ export default function Contact() {
   const [success, setSuccess] = useState(false)
 
   const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault()
-    if (!form.name.trim() || !form.wechat.trim()) return
+  e.preventDefault()
+  if (!form.name.trim() || !form.wechat.trim()) return
 
-    setSubmitting(true)
-    try {
-      const res = await fetch('/api/leads', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(form),
-      })
-      if (res.ok) {
-        setSuccess(true)
-        setForm({ name: '', wechat: '', business: '' })
-      }
-    } catch {
-      // silently fail
-    } finally {
-      setSubmitting(false)
+  setSubmitting(true)
+  try {
+    const res = await fetch('/api/leads', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(form),
+    })
+    
+    const data = await res.json()
+    console.log('API response:', res.status, data)  // 加这行
+    
+    if (res.ok) {
+      setSuccess(true)
+      setForm({ name: '', wechat: '', business: '' })
+    } else {
+      alert('提交失败：' + JSON.stringify(data))  // 加这行
     }
+  } catch (err) {
+    console.error('fetch error:', err)  // 改这行
+    alert('网络错误：' + err)           // 加这行
+  } finally {
+    setSubmitting(false)
   }
+}
 
   return (
     <section id="contact" className="relative py-20 sm:py-28">
