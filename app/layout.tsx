@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "陆哥AI工作室 | AI Agent 自动化解决方案",
+  title: "昆西AI工作室 | AI Agent 自动化解决方案",
   description:
     "帮中小企业把重复工作自动化，客服、跟单、数据整理，交给 AI 来做",
 };

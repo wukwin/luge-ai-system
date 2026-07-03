@@ -26,7 +26,7 @@ export default function About() {
                 </span>
               </div>
             </div>
-            <h3 className="text-xl font-bold mb-1">陆哥</h3>
+            <h3 className="text-xl font-bold mb-1">昆西</h3>
             <p className="text-sm text-muted-foreground">
               AI 自动化工程师 · 帮助中小企业用 AI 降本增效
             </p>

@@ -15,7 +15,7 @@ export default function Footer() {
               <div className="size-7 rounded-lg bg-gradient-to-br from-[#6366F1] to-[#EC4899] flex items-center justify-center text-white font-bold text-xs">
                 L
               </div>
-              <span className="text-base font-bold">陆哥AI</span>
+              <span className="text-base font-bold">昆西AI</span>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed max-w-xs">
               让 AI Agent 为中小企业降本增效，专注自动化解决方案落地。
@@ -46,7 +46,7 @@ export default function Footer() {
               备案号：沪ICP备XXXXXXXX号
             </p>
             <p className="text-sm text-muted-foreground">
-              &copy; {new Date().getFullYear()} 陆哥AI工作室. All rights reserved.
+              &copy; {new Date().getFullYear()} 昆西AI工作室. All rights reserved.
             </p>
           </div>
         </div>

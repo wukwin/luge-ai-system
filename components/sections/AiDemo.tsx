@@ -18,7 +18,7 @@ export default function AiDemo() {
   const [messages, setMessages] = useState<Message[]>([
     {
       role: 'assistant',
-      content: '你好！我是陆哥AI工作室的智能顾问 👋\n\n告诉我你的业务痛点，我来帮你分析如何用 AI Agent 实现自动化！',
+      content: '你好！我是昆西AI工作室的智能顾问 👋\n\n告诉我你的业务痛点，我来帮你分析如何用 AI Agent 实现自动化！',
     },
   ])
   const [input, setInput] = useState('')

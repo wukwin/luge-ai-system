@@ -39,7 +39,7 @@ export default function Navbar() {
           <div className="size-8 rounded-lg bg-gradient-to-br from-[#6366F1] to-[#EC4899] flex items-center justify-center text-white font-bold text-sm">
             L
           </div>
-          <span className="text-lg font-bold tracking-tight">陆哥AI</span>
+          <span className="text-lg font-bold tracking-tight">昆西AI</span>
         </a>
 
         {/* Desktop nav */}
